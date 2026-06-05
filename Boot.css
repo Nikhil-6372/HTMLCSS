@@ -1,0 +1,246 @@
+.sec-1 {
+  height: 100vh;
+  background-color: #0f172a;
+}
+.box {
+  height: 23vh;
+  background-color: #33486b;
+  border-radius: 10px;
+  color: white;
+  font-family: "Poppins", sans-serif;
+  text-align: center;
+}
+.box p {
+  font-size: 13px;
+}
+.sidebar {
+  width: 100%;
+  background: #111827;
+  padding: 30px 20px;
+  height: 65vh;
+  background-color: #33486b;
+  border-radius: 10px;
+  color: white;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.menu {
+  margin-bottom: 15px;
+}
+
+.menu a {
+  text-decoration: none;
+  color: #e2e8f0;
+  display: block;
+  padding: 14px 18px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.menu a:hover {
+  background: #2563eb;
+  padding-left: 25px;
+}
+
+.submenu {
+  max-height: 0;
+  overflow: hidden;
+  transition: 0.4s ease;
+  padding-left: 15px;
+}
+
+.dropdown:hover .submenu {
+  max-height: 200px;
+}
+
+.submenu li a {
+  font-size: 14px;
+  color: #cbd5e1;
+  background: #1e293b;
+  margin-top: 8px;
+}
+
+.submenu li a:hover {
+  background: #334155;
+}
+.boxheader {
+  height: 21vh;
+  background-color: #33486b;
+  border-radius: 10px;
+  color: white;
+  text-align: center;
+}
+.boxheader h4 {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  margin: 0px 0 8px 15px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+}
+.box button {
+  padding: 5px 3px 5px 3px;
+  border-radius: 7px;
+  background-color: #2563eb;
+  border: none;
+  font-size: 12px;
+}
+.boxheader button {
+  padding: 7px 9px 7px 9px;
+  border-radius: 7px;
+  background-color: #2563eb;
+  border: none;
+  font-size: 15px;
+  font-weight: 400;
+}
+.boxheader button:hover {
+  background: #ba752b;
+  padding-right: 15px;
+}
+.boxheader p {
+  text-align: justify;
+  margin-left: 15px;
+}
+.box button:hover {
+  background: #aef009;
+  padding-left: 15px;
+}
+.sec-2 {
+  min-height: 100vh;
+  background: #0f172a;
+  padding: 40px 0;
+}
+
+.box5 {
+  height: 120px;
+  border-radius: 14px;
+  background: #79817c;
+  border: 2px solid #334155;
+  transition: 0.4s ease;
+}
+
+.box5:hover {
+  transform: translateY(-5px);
+  background: #d5a91a;
+}
+
+.sec-3 {
+  height: 100vh;
+  width: 100%;
+  background-color: #5b7c80;
+}
+.navb {
+  background-color: #b079b8a6;
+  border-radius: 4px;
+}
+.head {
+  color: #e2e8f0;
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+}
+.btnn {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 5px;
+  gap: 5px;
+  margin-right: 5px;
+}
+.editicon {
+  color: #2563eb;
+}
+.deleteicon {
+  color: red;
+}
+thead {
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+}
+.imagg1 {
+  height: 150px;
+  width: 150px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.imagee {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.inpb {
+  width: 90%;
+  margin-left: 20px;
+  margin-right: 20px;
+}
+.ipb {
+  margin-left: 20px;
+}
+.bttn {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  margin-right: 20px;
+}
+.profile-img {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.project-card {
+  border-radius: 15px;
+  border: none;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+  height: 100%;
+}
+
+.add-card {
+  background-color:black;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  min-height: 220px;
+  padding: 30px;
+}
+
+.card-top-icons {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  color: gray;
+}
+
+.team img {
+  border-radius: 50%;
+  margin-left: -22px;
+}
+.sec-4{
+  height: 100vh;
+  width:100%;
+  background-color: #cbd5e1;
+}
+.team{
+  position: relative;
+}
+.team .team1{
+  position:absolute;
+  right: 20px;
+  top:0;
+}
+.team .team2{
+  position:absolute;
+  right: 15px;
+  top:0;
+}
+.team .team3{
+  position:absolute;
+  right: 10px;
+  top:0;
+}

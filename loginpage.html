@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+    <link rel="stylesheet" href="loginpage.css">
+</head>
+
+<body>
+    <div class="form-container">
+        <h2>Regestration Form</h2>
+        <form>
+
+            <label>E-mail:</label>
+            <input type="email" placeholder="Enter email">
+
+            <label>Full Name:</label>
+            <div class="row">
+                <input type="text" placeholder="First Name">
+                <input type="text" placeholder="Last Name">
+            </div>
+
+            <div class="row">
+                <select>
+                    <option>State</option>
+                    <option value="Odisha">Odisha</option>
+                    <option value="Gujrat">Gujrat</option>
+                    <option value="Karnataka">Karnataka</option>
+                </select>
+
+                <select>
+                    <option>City</option>
+                    <option value="Bhubaneswar">Bhubaneswar</option>
+                    <option value="Ahamadabad">Ahamadabad</option>
+                    <option value="Banglore">Banglore</option>
+                </select>
+            </div>
+
+            <label>Adress:</label>
+            <textarea placeholder="Enter adress"></textarea>
+
+            <label>Mobile no:</label>
+            <input type="number" placeholder="Enter Mobile no">
+
+            <label>technologies You Know :</label>
+            <div class="checkbox">
+                <label><input type="checkbox">HTML</label>
+                <label><input type="checkbox">CSS</label>
+                <label><input type="checkbox">JS</lable>
+            </div>
+
+            <label>Age Category :</label>
+            <div class="radio">
+                <label><input type="radio" name="age">16-18</label>
+                <label><input type="radio" name="age">19-20</label>
+                <label><input type="radio" name="age">21+</label>
+            </div>
+
+            <label>Upload Document :</label>
+            <input type="file">
+
+            <button type="submit">Submit</button>
+
+        </form>
+    </div>
+
+</body>
+
+</html>

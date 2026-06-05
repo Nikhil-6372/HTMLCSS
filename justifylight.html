@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Justified Gallery</title>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/justifiedGallery@3.8.1/dist/css/justifiedGallery.min.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/css/lightbox.min.css">
+
+    <style>
+        body {
+            background: #383b57;
+            padding: 20px;
+        }
+
+        #gallery {
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        #gallery img {
+            width: 100%;
+            display: block;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div id="gallery">
+
+        <a href="https://picsum.photos/id/1015/1200/800" data-lightbox="mygallery" data-title="Image 1">
+            <img src="https://picsum.photos/id/1015/300/200">
+        </a>
+
+        <a href="https://picsum.photos/id/1075/1200/800" data-lightbox="mygallery" data-title="Image 2">
+            <img src="https://picsum.photos/id/1075/300/200">
+        </a>
+
+        <a href="https://picsum.photos/id/1035/1200/800" data-lightbox="mygallery" data-title="Image 3">
+            <img src="https://picsum.photos/id/1035/300/200">
+        </a>
+
+        <a href="images/stunning-high-resolution-nature-and-landscape-backgrounds-breathtaking-scenery-in-hd-photo.jpg"
+            class="swipebox">
+            <img src="images/stunning-high-resolution-nature-and-landscape-backgrounds-breathtaking-scenery-in-hd-photo.jpg"
+                alt="">
+        </a>
+
+        <a href="images/similipal-initiative-logo.jpg" class="swipebox">
+            <img src="images/similipal-initiative-logo.jpg" alt="">
+        </a>
+
+        <a href="https://picsum.photos/id/1035/1200/800" class="swipebox">
+            <img src="https://picsum.photos/id/1035/400/300" alt="">
+        </a>
+
+        <a href="https://picsum.photos/id/1045/1200/800" data-lightbox="mygallery" data-title="Image 4">
+            <img src="https://picsum.photos/id/1045/300/200">
+        </a>
+
+        <a href="https://picsum.photos/id/1065/1200/800" data-lightbox="mygallery" data-title="Image 5">
+            <img src="https://picsum.photos/id/1065/300/200">
+        </a>
+
+        <a href="https://picsum.photos/id/1075/1200/800" data-lightbox="mygallery" data-title="Image 6">
+            <img src="https://picsum.photos/id/1075/300/200">
+        </a>
+
+    </div>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/justifiedGallery@3.8.1/dist/js/jquery.justifiedGallery.min.js"></script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/js/lightbox.min.js"></script>
+
+    <script>
+        $("#gallery").justifiedGallery({
+            rowHeight: 200,
+            margins: 5,
+            lastRow: 'nojustify'
+        });
+    </script>
+
+</body>
+
+</html>

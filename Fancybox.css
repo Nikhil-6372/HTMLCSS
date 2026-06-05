@@ -1,0 +1,433 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+.sec-1 {
+  width: 100%;
+  min-height: 100vh;
+  background-color: rgb(23, 23, 41);
+  position: relative;
+}
+.page {
+  display: flex;
+  justify-content: end;
+  color: gray;
+}
+
+.bar {
+  background-color: white;
+  padding: 10px 20px;
+}
+
+.im1 {
+  height: 60px;
+  width: auto;
+}
+
+.im2 {
+  height: 60px;
+  width: auto;
+}
+
+.logo {
+  gap: 40px;
+}
+
+.barc a {
+  text-decoration: none;
+  color: rgb(0, 0, 0);
+  font-family: "Inter", system-ui, sans-serif;
+  font-weight: 700;
+  font-size: 22px;
+}
+
+.barc {
+  gap: 50px;
+}
+
+.swiper {
+  width: 100%;
+  height: 619px;
+}
+
+.swiper-slide {
+  text-align: center;
+  font-size: 18px;
+  background: #444;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.swiper-slide img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+  width: 80%;
+  text-align: center;
+  color: #fff;
+}
+
+.search-box {
+  max-width: 600px;
+  margin: auto;
+}
+
+.section-title {
+  font-size: 2rem;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.sec-2 {
+  width: 100%;
+  min-height: 100vh;
+  background-color: rgb(37, 37, 65);
+  position: relative;
+}
+.header {
+  background-color: white;
+  padding: 0px 20px;
+}
+.header h2 {
+  font-weight: 700;
+  font-family: "Inter", system-ui, sans-serif;
+}
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+}
+.display-4 {
+  font-size: 48px;
+}
+
+.place-card {
+  border: none;
+  border-radius: 15px;
+  overflow: hidden;
+  transition: 0.3s;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+  height: 100%;
+}
+
+.place-card:hover {
+  transform: translateY(-5px);
+}
+
+.place-card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+.place-card .card-body {
+  background: linear-gradient(135deg, #ff9966, #ff5e62);
+  color: #fff;
+  padding: 15px;
+  text-align: center;
+  object-fit: cover;
+}
+
+.place-card .card-body h5 {
+  margin: 0;
+  font-weight: 600;
+}
+
+.section-title-custom {
+  text-align: center;
+}
+
+.section-title-custom h2 {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.title-line {
+  border: 0;
+  height: 3px;
+  width: 100%;
+  opacity: 1;
+  background: black;
+}
+
+.image img {
+  height: 50px;
+  width: 100px;
+}
+
+.swiper-slide {
+  position: relative;
+}
+
+.place-card {
+  position: relative;
+  border: none;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+.place-card img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  transition: 0.4s;
+}
+
+.place-card:hover img {
+  transform: scale(1.08);
+}
+
+.abd {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  padding: 15px;
+  background: rgba(0, 0, 0, 0.55);
+  color: white;
+  z-index: 2;
+}
+
+.abd p {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.fancybox__image {
+  object-fit: contain !important;
+}
+.card-img-top {
+  box-shadow: 5px 5px 5px 5px;
+}
+.flipbook-btn {
+  background-color: #f2a65a;
+  color: white;
+  border: none;
+  text-decoration: none;
+  padding: 14px 45px 14px 22px;
+  font-family: "Urbanist", sans-serif;
+  font-weight: 600;
+  font-size: 16px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  position: relative;
+  gap: 10px;
+  clip-path: polygon(3% 0%, 90% 5%, 100% 85%, 0% 100%);
+}
+.seec2 {
+  min-height: 120vh;
+  background-color: rgb(255, 255, 255);
+  width: 100%;
+}
+/* .sec-3{
+  min-height:100vh;
+  background-color: rgb(62, 62, 89);
+  width: 100%;
+  
+}
+.foorm{
+  background-color: white;
+  border-radius: 15px;
+  min-height:60vh;
+  position: relative;
+  
+}
+.swpr{
+  background-color: white;
+  border-radius: 15px;
+  min-height:60vh;
+}
+.mainn{
+object-fit: cover;
+border-radius: 15px;
+}
+.mainn img{
+  object-fit: cover;
+border-radius: 15px;
+}
+.mbtt{
+  color:rgb(95, 50, 50)
+}
+.innp{
+  width:80%;
+  position: absolute;
+  
+}
+.mytable{
+  margin-top: auto;
+  
+} */
+.sec-3 {
+  min-height: 100vh;
+  width: 100%;
+  background-color: #ffffff;
+  padding: 40px 0;
+  display: flex;
+  align-items: center;
+}
+
+/* Make both cards equal height */
+.foorm,
+.swpr {
+  height: 70vh;
+  border-radius: 15px;
+  overflow: hidden;
+  background-color: #7ba3db;
+}
+.swpr {
+  background-color: #ffffff;
+}
+
+/* Form Card */
+.foorm {
+  overflow-y: auto;
+}
+
+/* Search Box */
+.innp {
+  width: 80%;
+}
+
+/* Table */
+.mytable {
+  margin-top: 20px;
+}
+
+/* Swiper */
+.mySwiper11 {
+  width: 100%;
+  height: 100%;
+}
+
+.swiper-wrapper {
+  height: 100%;
+}
+
+.swiper-slide {
+  height: 100%;
+}
+
+.swiper-slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Optional Scrollbar Styling */
+.foorm::-webkit-scrollbar {
+  width: 8px;
+}
+
+.foorm::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 10px;
+}
+
+.foorm::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+.foorm {
+  height: 70vh;
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+/* Scroll Area */
+.task-container {
+  height: calc(70vh - 100px);
+  overflow-y: auto;
+}
+
+/* Each Row */
+.task-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  margin-bottom: 12px;
+  background: #f8f9fa;
+  border-radius: 10px;
+  background-color: #f1f5f9;
+}
+
+/* Text */
+.task-item span {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+/* Bin Icon */
+.task-item i {
+  color: red;
+  cursor: pointer;
+  font-size: 20px;
+}
+
+/* Scrollbar */
+.task-container::-webkit-scrollbar {
+  width: 8px;
+}
+
+.task-container::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 10px;
+}
+.mbtt {
+  color: brown;
+}
+.xyz {
+  margin-bottom: 30px;
+}
+.sec4 {
+  min-height: 100vh;
+  width: 100%;
+  background-color: #ffffff;
+  padding: 40px 0;
+  display: flex;
+  align-items: center;
+}
+.garl1 {
+  background-color: #888;
+  height: 50vh;
+}
+.garl2 {
+  background-color: #555;
+  height: 50vh;
+}
+.box {
+  display: flex;
+  position: relative;
+  margin-bottom: 50px;
+  /* background-color: #444; */
+}
+.one {
+  padding-left: 50px;
+  padding-right: 100px;
+  padding-top: 50px;
+  background-color: #4903f44d;
+  border: none;
+  border-radius: 5px;
+}
+.active {
+  background-color: darkgreen;
+  border: none;
+}
+.container {
+  margin-top: 50px;
+}

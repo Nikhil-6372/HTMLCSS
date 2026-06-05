@@ -1,0 +1,67 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 40px;
+  background-color: white;
+}
+.hdimg {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.logo-1 {
+  max-width: 100%;
+  height: 62px;
+}
+.logo-2 {
+  margin-left: 30px;
+  height: 70px;
+}
+.nvhead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+nav a {
+  text-decoration: none;
+  color: #333;
+  padding: 0 15px;
+}
+.nvh {
+  font-size: 18px;
+  font-weight: bold;
+  font-family: "Urbanist", sans-serif;
+}
+.flipbook-btn {
+  background-color: #f2a65a;
+  color: white;
+  border: none;
+  text-decoration: none;
+  padding: 14px 45px 14px 22px;
+  font-family: "Urbanist", sans-serif;
+  font-weight: 600;
+  font-size: 16px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  position: relative;
+  gap: 10px;
+  clip-path: polygon(3% 0%, 90% 5%, 100% 85%, 0% 100%);
+}
+.bgm {
+  background: url("thesimilipalbanner-01.webp") no-repeat center/cover;
+  height: 90vh;
+  width: 100%;
+}
+.content{
+  position:relative;
+  padding: 120px;
+  color:white;
+  font-size:150px;
+  font-family: "Playfair Display", serif;
+}

@@ -1,0 +1,33 @@
+h1 {
+        text-align: center;
+      }
+      .first {
+        font-size: 40px;
+        padding: 5px 10px 5px;
+        background-color: rgb(74, 29, 210);
+        font-style: initial;
+        color: rgb(208, 243, 13);
+        text-align: center;
+        border: 3px dashed black;
+        border-radius: 20px;
+      }
+      .second {
+        font-size: 40px;
+        padding: 5px 10px 5px;
+        background-color: #9a1156;
+        font-style: initial;
+        color: #0dd621;
+        text-align: center;
+        border: 3px dashed #000000;
+        border-radius: 20px;
+      }
+      .third {
+        font-size: 40px;
+        padding: 5px 10px 5px;
+        background-color: hsl(62, 76%, 47%);
+        font-style: initial;
+        color: hsl(0, 91%, 50%);
+        text-align: center;
+        border: 3px dashed hsl(0, 34%, 36%); 
+        border-radius: 20px;
+      }

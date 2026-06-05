@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Gallery Demo</title>
+
+    <!-- Bootstrap (optional) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Justified Gallery CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/justifiedGallery/3.8.1/css/justifiedGallery.min.css"/>
+
+    <!-- Fancybox CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/fancybox/fancybox.css"/>
+
+    <style>
+        body {
+            background: #111;
+            color: white;
+            font-family: Arial;
+        }
+
+        /* MAIN COVER IMAGE */
+        .cover {
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+            cursor: pointer;
+            border-radius: 15px;
+            margin-bottom: 30px;
+        }
+
+        /* GALLERY IMAGE STYLE */
+        #myGallery img {
+            width: 100%;
+            border-radius: 10px;
+            transition: 0.3s;
+        }
+
+        #myGallery img:hover {
+            transform: scale(1.05);
+        }
+
+        #myGallery {
+            display: none; /* hidden until click */
+        }
+    </style>
+</head>
+
+<body class="p-4">
+
+    <!-- 1️⃣ SINGLE IMAGE (ENTRY POINT) -->
+    <img src="https://picsum.photos/1200/600?random=1" class="cover" id="openGallery">
+
+    <!-- 2️⃣ GALLERY -->
+    <div id="myGallery">
+
+        <a href="https://picsum.photos/1200/800?random=2" data-fancybox="gallery">
+            <img src="https://picsum.photos/300/200?random=2">
+        </a>
+
+        <a href="https://picsum.photos/1200/800?random=3" data-fancybox="gallery">
+            <img src="https://picsum.photos/300/200?random=3">
+        </a>
+
+        <a href="https://picsum.photos/1200/800?random=4" data-fancybox="gallery">
+            <img src="https://picsum.photos/300/200?random=4">
+        </a>
+
+        <a href="https://picsum.photos/1200/800?random=5" data-fancybox="gallery">
+            <img src="https://picsum.photos/300/200?random=5">
+        </a>
+
+        <a href="https://picsum.photos/1200/800?random=6" data-fancybox="gallery">
+            <img src="https://picsum.photos/300/200?random=6">
+        </a>
+
+    </div>
+
+
+    <!-- JS LIBRARIES -->
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/justifiedGallery/3.8.1/js/jquery.justifiedGallery.min.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/fancybox/fancybox.umd.js"></script>
+
+
+    <script>
+        $(document).ready(function () {
+
+            // 3️⃣ INIT JUSTIFIED GALLERY
+            $("#myGallery").justifiedGallery({
+                rowHeight: 180,
+                margins: 6
+            });
+
+            // 4️⃣ FANCYBOX INIT
+            Fancybox.bind("[data-fancybox='gallery']");
+
+            // 5️⃣ CLICK COVER IMAGE → SHOW GALLERY
+            $("#openGallery").click(function () {
+                $("#myGallery").fadeIn();
+                $('html, body').animate({
+                    scrollTop: $("#myGallery").offset().top
+                }, 600);
+            });
+
+        });
+    </script>
+
+</body>
+
+</html>

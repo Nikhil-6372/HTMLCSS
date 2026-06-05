@@ -1,0 +1,62 @@
+nav {
+  display: flex;
+}
+ul {
+  display: flex;
+  list-style-type: none;
+  margin-left: auto;
+}
+ul,
+li {
+  padding: 20px;
+}
+li {
+  font-size: 30px;
+  padding-top: 5px;
+}
+img {
+  height: 80px;
+  width: 260px;
+  padding-top: 20px;
+}
+a {
+  text-decoration: none;
+}
+menu {
+  font-size: 16px;
+  padding: 2px;
+}
+.odiv {
+  border: 2px solid black;
+  height: 500px;
+}
+.sdiv {
+  display: flex;
+  justify-content: space-between;
+  background-color: rgb(92, 77, 77);
+  margin: 0 0 4px;
+}
+button {
+  height: 32px;
+  width: 90px;
+  margin: 23px;
+}
+h5 {
+  background-color: rgb(130, 228, 39);
+  color: rgb(0, 0, 0);
+  font-size: 26px;
+  padding: 8px;
+  margin: 18px;
+}
+.info {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+  background-image: url(photo (5).png);
+}
+.pimg {
+  height: 250px;
+  border-radius: 50%;
+  box-shadow: 7px 2px gray;
+}

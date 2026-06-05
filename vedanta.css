@@ -1,0 +1,185 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: poppins, sans-serif;
+}
+.vedanta {
+  background-image: url(./images/product-pat.png) ;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+  min-height: 100vh;
+  padding: 20px;
+}
+.navigation {
+  height: 10vh;
+  background-color: rgb(195, 227, 227);
+  display: flex;
+  position: relative;
+}
+.navigation .navbar {
+  display: flex;
+  position: absolute;
+  top: 32px;
+  right: 5px;
+  font-size: 15px;
+}
+nav a {
+  text-decoration: none;
+  color: rgb(0, 0, 0);
+  padding-left: 15px;
+  color: #000000;
+  font-weight: 600;
+}
+#menu {
+  width: 40px;
+  height: 17px;
+  object-fit: contain;
+}
+.navigation .top {
+  display: flex;
+  position: absolute;
+  top: 2px;
+  right: 25px;
+  color: #000000;
+}
+.top a {
+  text-decoration: none;
+  font-size: 15px;
+  padding-left: 45px;
+  color: #000000;
+  font-weight: 500;
+}
+.navigation h2 {
+  color: #0164a9;
+  font-weight: 900;
+  font-size: 27px;
+  padding-top: 14px;
+  padding-left: 20px;
+}
+.tp {
+  color: green;
+}
+.left {
+  font-size: 25px;
+  top: 0;
+  left: 0;
+}
+.section-header {
+  display: flex;
+  gap: 200px;
+  margin: 52px 209px;
+  color: #0164a9;
+}
+.middle {
+  font-weight: bolder;
+  width: 40%;
+  font-size: 15px;
+}
+.middle h1 {
+  font-weight: 400;
+}
+.cards {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0px 78px 0 78px;
+}
+.card-1 {
+  display: block;
+  position: relative;
+  padding: 20px 60px 20px 30px;
+  height: 92vh;
+  border-left: 1px solid #ccc;
+}
+#jkl {
+  margin-top: 50px;
+}
+.pig-iron {
+  width: 20%;
+}
+.cards .card-1 h5 {
+  font-size: 24px;
+  font-weight: 600;
+  margin: 0 0 20px 0;
+}
+.cd-1 {
+  position: relative;
+  height: 190px;
+  width: 320px;
+  border-radius: 20px;
+  background-color: rgb(74 73 73);
+}
+.cd-1 .img-1 {
+  position: absolute;
+  left: 5%;
+  top: 16%;
+  width: 279px;
+  overflow: visible;
+}
+.para p {
+  line-height: 1.41;
+  font-weight: 400;
+  font-size: 21px;
+  color: rgb(35, 35, 35);
+  margin-bottom: 22px;
+  margin-top: 54px;
+  width: 280px;
+}
+.Bn {
+  font-size: 40px;
+  font-weight: 600;
+  color: #0164a9;
+  letter-spacing: 1px;
+  margin-bottom: 0;
+}
+.rr {
+  font-size: 16px;
+  color: #0164a9;
+}
+
+.cards .card-1 h5 {
+  font-size: 24px;
+  font-weight: 600;
+  margin: 0 0 20px 0;
+}
+.cd-1 {
+  height: 190px;
+  width: 320px;
+  border-radius: 20px;
+  background-color: rgb(74 73 73);
+}
+.img-1 {
+  position: absolute;
+  left: 11%;
+  top: 33%;
+  width: 299px;
+  overflow: visible;
+}
+.para p {
+  line-height: 1.41;
+  font-weight: 400;
+  font-size: 21px;
+  color: rgb(35, 35, 35);
+  margin-bottom: 22px;
+  margin-top: 54px;
+  width: 280px;
+}
+.Bn {
+  font-size: 40px;
+  font-weight: 600;
+  color: #0164a9;
+  letter-spacing: 1px;
+  margin-bottom: 0;
+}
+.rr {
+  font-size: 16px;
+  color: #0164a9;
+} 
+.arr {
+  height: 20px;
+  width: 20px;
+  margin-top: 20px;
+  border: 1px solid black;
+  border-radius: 50%;
+}
